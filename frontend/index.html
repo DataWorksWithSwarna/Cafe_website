@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Claws Café</title>
+    <link href="/img_logo/logo.jpg" rel="icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo d-flex align-items-center">
+                <img src="/img_logo/logo.jpg" alt="Cafe Logo">
+                <span>Cozy Claws Café</span>
+            </div>
+
+            <ul class="nav-links py-3 mb-3">
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="menu.html">Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero container text-center mt-5">
+        <h1>Welcome to Cozy Claws Café</h1>
+        <img src="/images/coffee.jpg" alt="Cozy Claws Cafe" class="img-fluid my-4 rounded">
+        <p>Your one-stop destination for delicious treats and cozy vibes. Whether you're looking for a quick bite or
+            a relaxing place to unwind, we've got you covered. Come in and enjoy our wide selection of beverages and
+            snacks, all served with a smile!</p>
+
+
+        <!-- Card Group -->
+        <div class="card-group container mt-5 mb-7 d-flex justify-content-center gap-4">
+            <div class="card">
+                <img src="/images/cliche.jpg" class="card-img-top" alt="juice">
+                <div class="card-body">
+                    <h5 class="card-title">Cliché Coffee</h5>
+                    <p class="card-text">Experience the perfect blend of rich flavors and cozy ambiance.</p>
+                    <a class="paw-image-btn" href="menu.html#coffee">
+                        <img src="/images/catbutton.jpg" alt="paw">
+                    </a>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="/images/cake.jpg" class="card-img-top" alt="macaron">
+                <div class="card-body">
+                    <h5 class="card-title">Cakes & Pastries</h5>
+                    <p class="card-text">Delicious baked goods to satisfy your sweet tooth.</p>
+                    <a class="paw-image-btn" href="menu.html#cakes">
+                        <img src="/images/catbutton.jpg" alt="paw">
+                    </a>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="/images/kitty.jpg" class="card-img-top" alt="smoothie">
+                <div class="card-body">
+                    <h5 class="card-title">Cat Purr and Love</h5>
+                    <p class="card-text">Cuddle up with your feline friend and enjoy a cozy moment together.</p>
+                    <a class="paw-image-btn" href="cat.html">
+                        <img src="/images/catbutton.jpg" alt="paw">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-group container mt-5 mb-7 d-flex justify-content-center gap-4">
+            <div class="card">
+                <img src="/images/juice.jpg" class="card-img-top" alt="juice">
+                <div class="card-body">
+                    <h5 class="card-title">Juicy Gossip</h5>
+                    <p class="card-text">Check out our wide range of fresh juices with fresh gossip.</p>
+                    <a class="paw-image-btn" href="menu.html#juice">
+                        <img src="/images/catbutton.jpg" alt="paw">
+                    </a>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="/images/macaron.jpg" class="card-img-top" alt="macaron">
+                <div class="card-body">
+                    <h5 class="card-title">Bakery Bits</h5>
+                    <p class="card-text">Sweet treats and savory options.</p>
+                    <a class="paw-image-btn" href="menu.html#bakery">
+                        <img src="/images/catbutton.jpg" alt="paw">
+                    </a>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="/images/tea2.jpg" class="card-img-top" alt="smoothie">
+                <div class="card-body">
+                    <h5 class="card-title">Tea Time</h5>
+                    <p class="card-text">Wide range of teas to keep you energized. </p>
+                    <a class="paw-image-btn" href="menu.html#tea">
+                        <img src="/images/catbutton.jpg" alt="paw">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Offcanvas -->
+        <div class="container text-center mt-5 mb-5">
+            <button class="cat-paw-btn" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">Check Out More
+                Events</button>
+            <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+                aria-labelledby="offcanvasWithBothOptionsLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Live Events</h5>
+                </div>
+                <div class="offcanvas-body">
+                    <div class="list-group">
+                        <a href="events.html" class="list-group-item list-group-item-action">Live Music Night - Every Friday at 7
+                            PM</a>
+                        <a href="events.html" class="list-group-item list-group-item-action">Art Exhibition - First Saturday of
+                            the Month</a>
+                        <a href="events.html" class="list-group-item list-group-item-action">Coffee Tasting Workshop - Second
+                            Sunday of the Month</a>
+                        <a href="events.html" class="list-group-item list-group-item-action">Book Club Meeting - Last Wednesday of
+                            the Month</a>
+                        <a href="events.html" class="list-group-item list-group-item-action">Stand-up Comedy Night - Every
+                            Thursday at 8 PM</a>
+                    </div>
+                    <a class="paw-register-btn" href="events.html#register">
+                        <img src="/images/reg.png" alt="paw">
+                        <span>Register</span>
+                    </a>
+                    <div class="mt-3">
+                        <button class="paw-close-btn" type="button" data-bs-dismiss="offcanvas">
+                            <img src="/images/closecat.jpg" alt="paw">
+                            <span>Close</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h2 class="text-center mt-5">Events at Cozy Claws Café</h2>
+        <p class="text-center mb-4">Join us for exciting events and activities happening at our café. From live
+            music to art
+            exhibitions, there's always something fun to experience at Cozy Claws Café!</p>
+        <!-- Carousel -->
+        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="2000">
+                    <img src="/images/event1.jpg" class="d-block w-100" alt="Event 1">
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                    <img src="/images/event2.jpg" class="d-block w-100" alt="Event 2">
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                    <img src="/images/event3.jpg" class="d-block w-100" alt="Event 3">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-light text-center text-lg-start mt-5">
+        <div class="container-fluid text-center w-100">
+            <p>&copy; 2026 Cozy Claws Café.</p>
+            <p>All rights reserved.</p>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

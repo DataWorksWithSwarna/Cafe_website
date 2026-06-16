@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link href="/img_logo/logo.jpg" rel="icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo d-flex align-items-center">
+                <img src="/img_logo/logo.jpg" alt="Cafe Logo">
+                <span>Cozy Claws Café</span>
+            </div>
+
+            <ul class="nav-links py-3 mb-3">
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="index.html">Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="events-section">
+
+        <h1 class="events-heading">
+            Upcoming Events
+        </h1>
+
+        <div id="events-container"></div>
+
+    </section>
+
+
+    <!-- Registration Form -->
+    <form class="form" id="registrationForm" style="max-width: 500px; margin: 0 auto;" padding="3">
+        <h1 class="text-center mb-4" id="register">Register for Events</h1>
+        <label for="name" class="form-label"> Full Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your full name">
+        <label for="email" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="email" placeholder="name@example.com">
+        <label for="phone" class="form-label">Phone Number</label>
+        <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number"><br>
+        <select id="eventSelect" class="form-select" aria-label="Event Selection"
+            style="max-width: 500px; margin: 0 auto;" padding="3">
+            <option selected disabled>
+                Select an Event to Register
+            </option>
+        </select>
+
+        <div class="d-grid gap-2 col-6 mx-auto mt-3">
+            <button type="submit" class="paw-register-btn">
+                <img src="/images/reg.png" alt="paw">
+                <span>Register</span>
+            </button>
+        </div>
+    </form>
+
+
+
+
+
+
+    <footer class="bg-light text-center text-lg-start mt-5">
+        <div class="container-fluid text-center w-100">
+            <p>&copy; 2026 Cozy Claws Café.</p>
+            <p>All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

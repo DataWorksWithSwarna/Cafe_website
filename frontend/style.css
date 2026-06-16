@@ -1,0 +1,334 @@
+
+
+header {
+  background-image: url('/images/hero.jpg');
+  background-size: cover;
+  color: rgb(35, 34, 34);
+  padding: 1rem 0;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+footer {
+    background-image: url('/images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: black solid 1px;
+
+    color: rgb(20, 20, 20);
+    width: 100%;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    width:90%;
+    margin:30px auto;
+    padding:15px 25px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:rgba(167, 233, 172, 0.584);
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(2, 67, 11, 0.873);
+
+    border-radius:20px;
+}
+
+/* LOGO */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding: 12px;
+
+    color:rgb(22, 99, 5);
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+
+    border-radius:50%;   /* makes it round */
+
+    object-fit:cover;
+
+    border:2px solid white;
+}
+
+/* LINKS */
+
+.nav-links{
+    display:flex;
+    gap:15px;
+    list-style:none;
+}
+
+/* PILL BUTTONS */
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight: bold;
+
+    padding:10px 22px;
+
+    border-radius:999px;
+
+    transition:0.3s ease;
+
+    background:transparent;
+}
+
+/* HOVER EFFECT */
+
+.nav-links a:hover{
+    background:#a2efab;
+    color:black;
+    font-weight: bold;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 0 15px #a9deb6;
+}
+
+/* ACTIVE BUTTON */
+
+.nav-links .active{
+    background:white;
+    color:black;
+    font-weight:bold;
+}
+
+.carousel{
+    width:90%;
+    margin:40px auto;
+
+    border-radius:25px;
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.carousel img{
+    height:500px;
+    object-fit:cover;
+}
+
+.container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0;
+}
+
+/* PAW ICON */
+.paw-image-btn{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.paw-image-btn img{
+    width: 60px;
+    transition: 0.3s;
+}
+
+.paw-image-btn img:hover{
+    transform: rotate(-10deg) scale(1.1);
+}
+
+.cat-paw-btn{
+    background: #95b795;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 60% 60% 50% 50%;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+}
+
+/* paw toes */
+.cat-paw-btn::before,
+.cat-paw-btn::after{
+    position: absolute;
+    top: -18px;
+    left: 10px;
+    font-size: 10px;
+    color: #94c195;
+}
+
+/* REGISTER BUTTON */
+.paw-register-btn{
+    border: none;
+    background: transparent;
+    display: flex;
+    flex-direction: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.paw-register-btn img{
+    width: 100px;
+    transition: 0.3s;
+}
+
+.paw-register-btn:hover img{
+    transform: scale(1.1);
+}
+
+.paw-register-btn span{
+    margin-top: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
+
+/* CLOSE BUTTON */
+
+.paw-close-btn{
+    border: none;
+    background: transparent;
+    display: flex;
+    flex-direction: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.paw-close-btn:hover img{
+    transform: scale(1.1);
+}
+
+.paw-close-btn img{
+    width: 110px;
+    transition: 0.3s;
+}
+
+.paw-close-btn span{
+    margin-left: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(21, 20, 20);
+}
+
+/* MENU */
+
+.menu-card{
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+
+    transition: 0.3s ease;
+}
+
+.menu-card:hover{
+    transform: scale(1.02);
+}
+
+.menu-img img{
+    width: 220px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.menu-content{
+    color: black;
+}
+
+.price{
+    font-size: 1.2rem;
+    color: #2d8b1a;
+}
+
+/* BACK TO TOP BUTTON */
+.back-to-top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.back-to-top img{
+    width: 120px;
+    transition: 0.3s;
+}
+
+.back-to-top:hover img{
+    transform: scale(1.1);
+}
+
+/* Events */
+.events-section{
+    padding: 40px;
+}
+
+.events-heading{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:3rem;
+}
+
+#events-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.event-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+}
+
+.event-image{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.event-content{
+    padding:20px;
+}
+
+.event-date{
+    font-weight:bold;
+    color:#ff6b81;
+}

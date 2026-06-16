@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat</title>
+    <link href="/img_logo/logo.jpg" rel="icon">
+    <link rel="stylesheet" href="catstyle.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="pixel-header">
+
+        <div class="logo-section">
+            <img src="/img_logo/logo.jpg" alt="Cozy Claws Logo" class="logo-img" width="50" height="50">
+            <h3> Cozy Claws Café Cat Character Page</h3>
+        </div>
+
+
+        <nav>
+            <ul class="pixel-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="menu.html">Menu</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <div class="container py-5">
+        <h1> Choose Your Cat!</h1>
+        <p class="text-center mb-5"> Meet our adorable feline friends who are ready to steal your heart! Click the like
+            button to show your love for each cat. Which one is your favorite? </p>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+            <!-- CARD 1 -->
+            <div class="col">
+                <div class="pixel-card">
+                    <div class="img-box">
+                        <img src="/images/kitty.jpg" alt="Todd">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>🐾 Todd</h3>
+
+                        <p>
+                            Friendly and curious cat who loves feather toys
+                            and sunny naps.
+                        </p>
+
+                        <button class="like-btn" onclick="increaseLike(this)">
+                            💖 Like <span class="like-count"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col">
+                <div class="pixel-card">
+                    <div class="img-box">
+                        <img src="/images/luci.jpg" alt="Luci">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>😈 Luci</h3>
+
+                        <p>
+                            Playful and affectionate cat who loves cuddles
+                            and adventures.
+                        </p>
+
+                        <button class="like-btn" onclick="increaseLike(this)">
+                            💖 Like <span class="like-count"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col">
+                <div class="pixel-card">
+                    <div class="img-box">
+                        <img src="/images/scoopy.jpg" alt="Scoopy">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>✨ Scoopy</h3>
+
+                        <p>
+                            Energetic little chaos gremlin obsessed with
+                            laser pointers.
+                        </p>
+
+                        <button class="like-btn" onclick="increaseLike(this)">
+                            💖 Like <span class="like-count"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="col">
+                <div class="pixel-card">
+                    <div class="img-box">
+                        <img src="/images/tim.jpg" alt="Tim">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>🦭 Tim</h3>
+
+                        <p>
+                            Chill and laid-back cat who enjoys long naps
+                            and gentle pets.
+                        </p>
+
+                        <button class="like-btn" onclick="increaseLike(this)">
+                            💖 Like <span class="like-count"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="col">
+                <div class="pixel-card">
+                    <div class="img-box">
+                        <img src="/images/tiny.jpg" alt="Tiny">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>🤏 Tiny</h3>
+
+                        <p>
+                            Small and sweet cat who loves being held and
+                            showered with affection.
+                        </p>
+
+                        <button class="like-btn" onclick="increaseLike(this)">
+                            💖 Like <span class="like-count"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="col">
+                <div class="pixel-card">
+                    <div class="img-box">
+                        <img src="/images/minna.jpg" alt="Minna">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>🌸 Minna</h3>
+
+                        <p>
+                            Sweet and gentle cat who enjoys calm cuddles
+                            and soft pets.
+                        </p>
+
+                        <button class="like-btn" onclick="increaseLike(this)">
+                            💖 Like <span class="like-count"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- FOOTER -->
+    <footer class="pixel-footer">
+
+        <div class="footer-content">
+            <h3>🐱 Cozy Claws Café</h3>
+
+            <p>Made with paws, pixels & pink vibes ✨</p>
+
+            <p>© 2026 All Rights Reserved</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>
